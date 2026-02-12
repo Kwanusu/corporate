@@ -18,10 +18,10 @@ Ensure you have [Git](https://git-scm.com/) installed. No local server (like Nod
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/innovet-tech.git
+git clone https://github.com/Kwanusu/corporate.git
 
 # Navigate into the project directory
-cd innovet-tech
+cd corporate
 
 ```
 
